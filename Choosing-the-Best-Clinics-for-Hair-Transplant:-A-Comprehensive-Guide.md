@@ -9,12 +9,12 @@ Choosing the right hair transplant clinic involves careful consideration of seve
 1. Board Certification: It is paramount to ensure that the clinic is board-certified and aligns with industry standards. Nirmiti Cosmetic Center, overseen by Dr. Neeraj Bhaban, maintains high-level certification, providing assurance of quality and expertise.
 2. Surgeon's Expertise: Research the qualifications and experience of the lead surgeon. Dr. Neeraj Bhaban's wealth of experience in hair transplantation ensures that each patient receives the highest level of care and achieves optimal results.
 3. Clinic's Track Record: Investigate the clinic's track record by reviewing before-and-after photos of previous patients. Nirmiti Cosmetic Center proudly showcases these, offering transparency and allowing potential patients to gauge the clinic's capabilities.
-Researching the Reputation and Credentials of Hair Transplant Clinics
+### Researching the Reputation and Credentials of Hair Transplant Clinics
 Ensuring the clinic's reputation and credentials align with your expectations is crucial. Here's how to navigate this aspect:
 1. Online Presence: A reputable clinic maintains a strong online presence. Nirmiti Cosmetic Center's website and social media platforms offer a wealth of information, allowing potential patients to make informed decisions and understand the clinic's commitment to excellence.
 2. Medical Board Certification: Verify the clinic's certification with relevant medical boards. Nirmiti Cosmetic Center's dedication to adhering to medical standards ensures ethical and professional practices.
 3. Accreditations: Recognized healthcare accreditations are positive indicators of a clinic's commitment to quality care and patient safety. Nirmiti Cosmetic Center upholds these accreditations, providing patients with confidence in the clinic's standards.
-Comparing the [Cost of Hair Transplant Treatment](https://nirmiticosmeticcentre.com/hair-transplant/)
+### Comparing the [Cost of Hair Transplant Treatment](https://nirmiticosmeticcentre.com/hair-transplant/)
 While cost is a consideration, understanding the overall value for money is crucial. Consider the following steps when comparing costs:
 1.	Transparent Pricing: Seek clinics that offer transparent pricing structures. Nirmiti Cosmetic Center believes in transparency, providing clear information about the cost of hair transplant treatment. This upfront approach ensures that patients are well-informed from the start.
 2.	Inclusions and Exclusions: Understand what is included in the quoted cost. Some clinics may have additional charges for post-operative care, medications, or follow-up appointments. Nirmiti Cosmetic Center ensures that patients are aware of all associated costs upfront, minimizing surprises.
